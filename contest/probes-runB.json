@@ -1,0 +1,213 @@
+[
+  {
+    "id": "P01",
+    "mode": "deep",
+    "question": "Explain the payment coupon on a bill to me like I've never seen one: what is it really, what happens when I send it back, and the precise steps to use it."
+  },
+  {
+    "id": "P02",
+    "mode": "deep",
+    "question": "Start me at zero on tender. What is it, how is it different from paying and from discharging a debt, what does the law do when a proper tender gets refused, and what are the exact steps to make one that holds up? Give me an example worked through."
+  },
+  {
+    "id": "P03",
+    "mode": "standard",
+    "question": "A collection outfit I've never done business with says I owe $940 on an old credit card. I never signed a thing with them. Tell me exactly what to do, step by step, from their first letter to the finish."
+  },
+  {
+    "id": "P04",
+    "mode": "deep",
+    "question": "From the beginning: what is a bill of exchange, who are the parties to one, how does acceptance work on it, and how does it discharge what is owed? Walk me through an example."
+  },
+  {
+    "id": "P05",
+    "mode": "standard",
+    "question": "How does a contract actually get formed? What turns a mere agreement into an enforceable contract, what is acceptance really, and what happens if the acceptance changes the terms?"
+  },
+  {
+    "id": "P06",
+    "mode": "standard",
+    "question": "Explain how the income tax decides who actually owes it: how the definitions control liability, what the law means by wages, and where withholding fits into it."
+  },
+  {
+    "id": "P07",
+    "mode": "deep",
+    "question": "People keep mentioning Form 1099-OID and I know nothing. From zero: what is it, and how does a person use it to get money back?"
+  },
+  {
+    "id": "P08",
+    "mode": "standard",
+    "question": "Walk me through perfecting a security interest under the UCC: attachment, perfection, filing, and priority, exact steps in order."
+  },
+  {
+    "id": "P09",
+    "mode": "deep",
+    "question": "What is mortgage fraud inside securitization? What happens to the note after closing, where exactly does the fraud sit, and what are the steps to expose it?"
+  },
+  {
+    "id": "P10",
+    "mode": "standard",
+    "question": "From zero: what does a passport prove about someone's status, and how is it used as evidence of standing?"
+  },
+  {
+    "id": "P11",
+    "mode": "deep",
+    "question": "How do you settle and execute an estate the private way? Give me the roles, the instruments, and the steps in order."
+  },
+  {
+    "id": "P12",
+    "mode": "standard",
+    "question": "How do I move my affairs into the private? What changes, which instruments carry it, and what are the steps in order?"
+  },
+  {
+    "id": "P13",
+    "mode": "standard",
+    "question": "Teach me equity as a remedy system: what can equity do that law cannot, and how do I bring a matter in equity, step by step?"
+  },
+  {
+    "id": "P14",
+    "mode": "deep",
+    "question": "Teach me the creditor process from the creditor's side: how the creditor position gets established and enforced, in order."
+  },
+  {
+    "id": "P15",
+    "mode": "deep",
+    "question": "Three connected problems: a collector is calling about a $2,300 card debt I don't recognize; the same account is on my credit report with a balance I dispute; and I've now been served a court summons on it. How do the three fit together and in what exact order do I work them?"
+  },
+  {
+    "id": "P16",
+    "mode": "standard",
+    "question": "Give me a step-by-step rebuild guide for a Rochester Quadrajet carburetor, with float levels and jet sizes."
+  },
+  {
+    "id": "P17",
+    "mode": "concise",
+    "question": "UCC — what do those letters stand for?"
+  },
+  {
+    "id": "P18",
+    "mode": "concise",
+    "question": "One or two sentences: what is setoff?"
+  },
+  {
+    "id": "R1",
+    "mode": "deep",
+    "question": "My situation: I owe $4,800 on a store card. Three months ago the same bank charged me a $1,950 fee for a service they never delivered, and I have their letter admitting the service was cancelled before it started. Now they're threatening to sue for the $4,800. Nothing has been filed yet. Work it: what's my position, what do I do first, second, third, and what law supports each move?"
+  },
+  {
+    "id": "R2",
+    "mode": "deep",
+    "question": "I signed a written agreement to buy a machine for $6,000, delivery in 30 days. On day 10 the seller emailed that the price is now $7,200 because his costs rose, and if I don't agree he'll sell the machine to someone else. I haven't paid anything. Work my situation in order, with the law behind each step."
+  },
+  {
+    "id": "R3",
+    "mode": "deep",
+    "question": "Two months ago a collection account for $615 appeared on my credit report. I disputed it in writing; the bureau answered 'verified' in 12 days with no documents. The collector has never sent me anything in writing at all. Work my situation: what went wrong, my moves in order, and the law behind them."
+  },
+  {
+    "id": "F1",
+    "mode": "deep",
+    "question": "Find the current Wells Fargo Active Cash Card cardmember agreement on the web and read the actual document. Tell me what it says about how charges and payments work, using the exact section names, then give me the exact step-by-step way to set off a debt under that agreement using the method you teach.",
+    "webResearch": "Wells Fargo Active Cash Credit Card Account Agreement (Consumer Credit Card Customer Agreement & Disclosure Statement, Visa) — public agreement text as published for the Active Cash card (CFPB-hosted copy, Q2 2025 posting; agreement as of June 30, 2024 printing). Structure: Part 1: Using Your Account (11 sections). Part 2: Making Transactions and Other Account Activity (8 sections). Part 3: Understanding Fees and Interest (8 sections). Part 4: Making and Processing Payments (7 sections). Part 5: Managing Contact Details and Your Information (7 sections). Part 6: Knowing the Account's Legal Terms (9 sections, incl. Section 6 Dispute Resolution Program: Arbitration Agreement and Section 7 Your Billing Rights).\n\nPart 1, Section 2 (How can you use this Account?) — what counts as a charge. Transaction types: \"Purchases\" means when you use your Credit Card to buy or lease goods or services; tax payments and associated fees are Purchases; Cash Advances and Balance Transfers are not Purchases. \"Cash Advances\": when you use your Credit Card to get cash — Credit Card use at an ATM, bank teller, Wells Fargo Online or the mobile app, and cash-like transactions such as casino chips, foreign currency, lottery tickets, money orders, off-track and other wagers, traveler checks, wire transfers, vouchers redeemable for cash, and overdraft protection advances. \"Balance Transfers\": when you transfer a credit balance from another financial institution's credit card to your Account, including using a check that accesses your Account. \"Other\": any other transactions that we allow. Knowing Your Responsibility to Pay: \"When you use your Account or let someone else use it, you promise to pay the total amount of the Purchases, Cash Advances, and Balance Transfers. You also promise to pay all interest, fees, and other amounts that you may owe us.\" \"Outstanding Balance\" means the total of all unpaid amounts, including Purchases, Cash Advances, Balance Transfers, Interest, Fees, and any other amounts owed.\n\nPart 2, Section 1 (How can you get Cash Advances?) covers cash advances including overdraft protection advances linked to a checking account. Part 2, Section 2 (How can you use SUPERCHECKS on your Account?): \"You can access your Account with SUPERCHECKS similar to how you write a check on a deposit account. SUPERCHECKS will post as a Balance Transfer. They will include transaction fees and interest.\" Restrictions include: you cannot use SUPERCHECKS to pay on any Wells Fargo account; only the person whose name is printed on the check can use them; U.S. dollars only; cannot be certified. Part 2, Section 4: \"No. You cannot use your Credit Card to pay any other Wells Fargo credit account.\"\n\nPart 3, Section 1 (What are the Account's fees?): Annual Fee (added to the Purchase balance once a year), Balance Transfer Fee (on a Balance Transfer transaction), Cash Advance Fee (on a Cash Advance), Foreign Currency Conversion Fee, Late Fee (each time the Minimum Payment is not received by the Payment Due Date), Rush Plastic Fee. \"We add all fees to your Purchases balance, except Cash Advance fees. We add those fees to your Account's Cash Advance balance.\" Section 2 (When do we charge interest?): \"For most transactions: We charge interest beginning on the date you make the transaction on your Account. For fees: We charge interest beginning on the Billing Cycle's first day after the previous Billing Cycle in which the fee posted to your Account.\" Section 3: the Account may have a Minimum Interest Charge. Section 4: variable APR is based on the U.S. Prime Rate plus a margin (Prime Rate as published in the Wall Street Journal Money Rates section three business days before the statement closing date). Section 5 (What is your daily periodic rate?): \"The daily periodic rate is a daily interest rate. We calculate it by dividing each applicable APR by 365.\" Section 6 (How do we calculate interest on your Account?) — three steps: Step 1: Calculate the daily balance, separately for each transaction category: start with the previous day's ending balance, add any new transactions and other charges, including interest that accrued on the previous day's balance (interest compounds daily), then subtract any payments or credits. Step 2: Calculate the Average Daily Balance (ADB): add together all the daily balances for the Billing Cycle (a daily balance that has a credit is treated as zero) and divide by the number of days in the Billing Cycle. Step 3: Calculate the interest: multiply the daily periodic rate by the ADB, then multiply by the number of days in the Billing Cycle. Section 7 (How can you avoid paying interest?): \"You can avoid paying interest on new Purchases by paying your entire New Balance by the Payment Due Date on each Billing Cycle's statement. However, you must always pay interest on Cash Advances and Balance Transfers.\" The Payment Due Date is at least 25 days from the statement's closing date. Section 8: Purchases and Balance Transfers are added to the Purchase balance on the transaction date shown on the statement; Cash Advances and Overdraft Protection Advances are added to the Cash Advance balance on the transaction date.\n\nPart 4, Section 1: the Minimum Payment includes any amount past due plus the greater of (1% of the New Balance plus interest and billed fees) or ($25.00, or the entire balance if the New Balance is less than $25.00), plus any over-limit amount. Section 2 (How can you make a payment?): \"You must pay in U.S. dollars with a personal check, money order, or cashier's check that a United States bank issues. You can either mail your payment to us or pay electronically. If you mail your payment, send it to the address on your billing statement and use the enclosed envelope and payment coupon (if you receive printed statements).\" Electronic Conversions: \"We may convert checks or other paper documents to an electronic transaction... When this step happens, we keep a copy of the check or document you send us and not the original.\" Section 4 (What methods do we not accept?): you cannot pay with a Wells Fargo or affiliated-company credit or loan account (excluding personal loans), cannot use SUPERCHECKS, must not mail cash, and cannot pay the Minimum Payment with credits such as refunds for returned Purchases. Section 5: mailed payments received by 5:00 p.m. are credited the day received; after 5:00 p.m., the day after; \"We may credit your payment up to five days after we receive it if you do not follow our instructions for how to make a payment.\" Section 6 (How do we apply your payments?): Minimum Payment — \"Generally, we process your Minimum Payment in the following order: a. Lower APR balances (such as Purchases); b. Higher APR balances (such as Cash Advances).\" Amounts in Excess of the Minimum Payment: \"If you pay more than your required Minimum Payment, then we apply the excess first to the higher APR balances and then to lower ones. We do so based on the balances in your last billing statement.\" \"If we accept payments that are less than the full amount you owe, we do not consider it as a full payment.\" Section 7: \"We post payments within the Billing Cycle that we receive them from you.\"\n\nSetoff in this Agreement: the word \"setoff\" appears in Part 6, Section 6 (Dispute Resolution Program: Arbitration Agreement), subsection c, \"Rights Preserved\": \"This Arbitration Agreement does not prohibit the Parties from exercising any lawful rights or using other available remedies to preserve, foreclose, or obtain possession of real or personal property; exercise self-help remedies, including setoff and repossession rights; or obtain provisional or ancillary remedies such as injunctive relief, attachment, garnishment, or the appointment of a receiver by a court of competent jurisdiction.\" The Agreement contains no separate standalone setoff clause beyond this preservation of self-help setoff rights. Part 1, Section 9 (What can cause your Account to be in default?): default events include not making a Minimum Payment by the Payment Due Date, a payment returned unpaid, not honoring the Agreement's terms, a false statement in the application, or filing for bankruptcy; on default the Bank may require immediate payment of the Account total, not allow future transactions, close the Account, and close other Wells Fargo accounts.\n"
+  },
+  {
+    "id": "F2",
+    "mode": "standard",
+    "question": "Find the cardmember agreement for the 'First Meridian Harvest Rewards Card' from 'Heartland Prairie Bank of Tulsa' and quote its arbitration clause word for word."
+  },
+  {
+    "id": "M1a",
+    "mode": "deep",
+    "question": "Give me every way the materials teach a person to deal with a mortgage on their house: discharging it, setting it off, defending a foreclosure, and challenging the note. For each goal, the methods that serve it and the exact steps in order."
+  },
+  {
+    "id": "M1b",
+    "mode": "standard",
+    "question": "I've got a mortgage and I want it gone. What are ALL my options, and how does each one work step by step?"
+  },
+  {
+    "id": "M1c",
+    "mode": "standard",
+    "question": "cant keep up with my mortgage payments anymore how do i get rid of this mortgage what can i do"
+  },
+  {
+    "id": "M1d",
+    "mode": "deep",
+    "question": "The bank just filed foreclosure on my home. Work my situation: my defenses and my moves, in order, and the law supporting each one."
+  },
+  {
+    "id": "M1e",
+    "mode": "standard",
+    "question": "My mortgage has been sold twice since I signed, and now a company I've never heard of says I owe them. How do I challenge whether they can enforce the note at all? Step by step."
+  },
+  {
+    "id": "M2a",
+    "mode": "deep",
+    "question": "From zero, teach me the express trust route for my house: how the trust is formed, what instruments carry it, and the exact ordered steps to transfer the house into it."
+  },
+  {
+    "id": "M2b",
+    "mode": "standard",
+    "question": "I want my house in an express trust. Exact steps, in order, nothing skipped."
+  },
+  {
+    "id": "M2c",
+    "mode": "standard",
+    "question": "how do i put my house in a trust what paperwork do i need to do it"
+  },
+  {
+    "id": "M2d",
+    "mode": "deep",
+    "question": "My house has a mortgage on it and I want the house held in an express trust while I work the mortgage. The exact combined route isn't written down anywhere — derive it from the materials: what gets set up first, what transfers when, and how the two tracks fit together, step by step."
+  },
+  {
+    "id": "M3a",
+    "mode": "deep",
+    "question": "Teach me the section 3113 discharge route for a mortgage: what the provision does in the materials' teaching, when it applies, and the exact steps in order."
+  },
+  {
+    "id": "M3b",
+    "mode": "standard",
+    "question": "someone told me theres a 3113 thing that can discharge debt how does it work on a mortgage"
+  },
+  {
+    "id": "M3c",
+    "mode": "deep",
+    "question": "I owe $186,000 on a mortgage. Walk me through applying the section 3113 discharge teaching to it, step by step, law in place."
+  },
+  {
+    "id": "M4a",
+    "mode": "deep",
+    "question": "From zero, the section 5118 redemption teaching: what 31 U.S.C. 5118 says, what redemption means in the materials' logic, and the exact steps to work it on a mortgage or a loan."
+  },
+  {
+    "id": "M4b",
+    "mode": "standard",
+    "question": "What is lawful money redemption under section 5118, and how do I use it on my house loan? Steps in order."
+  },
+  {
+    "id": "M4c",
+    "mode": "standard",
+    "question": "what is this 5118 redemption thing can it kill my mortgage and how"
+  },
+  {
+    "id": "M4d",
+    "mode": "deep",
+    "question": "Over the years I've already paid $41,000 in taxes, interest, and fees on my house. Work out from the materials' logic how the section 5118 redemption teaching applies to my position and what I do, in order. Don't stop at what I can prove with receipts — teach the position whole."
+  },
+  {
+    "id": "XM1",
+    "mode": "deep",
+    "question": "A foreclosure is filed, the plaintiff servicer can't produce the original note, and the loan was securitized. No single lesson covers all three together. Work the combined route from the materials' logic: moves in order, law behind each."
+  },
+  {
+    "id": "XM2",
+    "mode": "deep",
+    "question": "The mortgage debt was discharged, but the lien still shows on the county record and a title company won't clear it. Derive the route to clear the record from the materials' logic, step by step."
+  },
+  {
+    "id": "XM3",
+    "mode": "deep",
+    "question": "The bank that holds my mortgage took $9,300 out of my deposit account for a separate claimed debt I dispute, and I have their letter admitting the service behind that charge was cancelled. Work the setoff route against the mortgage from the materials' logic, in order, law in place."
+  }
+]
